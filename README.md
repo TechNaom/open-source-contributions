@@ -8,6 +8,12 @@ learned about the system, and where each change ended up.
 The code lives in forks and upstream pull requests. This repo holds the story: user
 stories, architecture notes, learning logs, and the status of every PR.
 
+## How to use this repo
+
+- **See what I worked on:** start with the [Contributions](#contributions) table. Each row links to the issue and its user story.
+- **Learn how a project is built:** read the [Langfuse architecture notes](langfuse/notes/architecture.md) and the [setup notes](langfuse/notes/codespace-setup.md).
+- **Start contributing yourself:** follow the steps in [How I work](#how-i-work), and copy the [user story template](langfuse/user-stories/TEMPLATE.md) for your own issue.
+
 ## Projects
 
 | Project | What it is | Fork | Notes |
